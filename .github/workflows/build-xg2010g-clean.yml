@@ -32,6 +32,7 @@ jobs:
 
       - name: Configure clean feeds (Official + PON/ONU only)
         run: |
+          rm -rf patches/feeds
           cat << 'EOF' > feeds.conf
           src-git packages https://github.com/immortalwrt/packages.git
           src-git luci https://github.com/immortalwrt/luci.git
